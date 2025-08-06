@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000235;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    position: relative;
+    margin: 0 12px;
+    padding: 15px 18px;
+    border-radius: 100%;
+    box-shadow: 0 3px 10px rgba(255,255,255,0.169);
+}
+
+a.icon::before{
+    font-family: 'fontAwesome';
+    color: #fff;
+    font-family: 20px;
+}
+a.facebook::before{
+    content: '\f09a';
+}
+a.dribble::before{
+    content: '\f17d';
+}
+a.printerest::before{
+    content: '\f0d2';
+}
+a.youtube::before{
+    content: '\f16a';
+}
+a.github::before{
+    content: '\f113';
+}
+a span{
+    background-color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Helvetica';
+    position: absolute;
+    bottom: 0;
+    left: -20px;
+    right: -25px;
+    padding: 5px;
+    transition: all 0.4s;
+    opacity: 0;
+}
+a span::before{
+    content: "";
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #fff;
+    position: absolute;
+    bottom: -5px;
+    left: 40px;
+}
+a:hover span{
+    bottom: 50px;
+    opacity: 1;
+}
+a.facebook:hover{
+    background-color: #4183d7;
+}
+a.facebook span{
+    color: #4183d7;
+}
+
+a.dribble:hover{
+    background-color: #f62459;
+}
+a.dribble span{
+    color: #f62459;
+}
+
+a.printerest:hover{
+    background-color: #f22613;
+}
+a.printerest span{
+    color: #f22613;
+}
+
+a.youtube:hover{
+    background-color: red;
+}
+a.youtube span{
+    color: red;
+}
+
+a.github:hover{
+    background-color: black;
+}
+a.github span{
+    color: black;
+}
